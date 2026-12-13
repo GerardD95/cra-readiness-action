@@ -24,6 +24,15 @@ Outputs: `score`, `passed`, `total`.
 
 No network calls, no dependencies, no data leaves your runner.
 
+Example summary:
+
+```
+## EU CRA readiness check: 42/100
+| | Signal | CRA theme | How to fix |
+| ✅ | License file | ... | |
+| ❌ | SBOM committed or generated in CI | Annex I Part II (1) | Generate a CycloneDX or SPDX SBOM in CI ... |
+```
+
 ## What it checks
 
 SECURITY.md and a reporting contact, supported-versions/support period, SBOM (committed or generated in CI), lockfile, Dependabot/Renovate, CI, security scanning (CodeQL, Trivy, OSV, etc.), advisory/patch process, LICENSE, CHANGELOG, and a started threat model / technical documentation. Rules and CRA theme mappings live in [`src/checks.js`](src/checks.js).
