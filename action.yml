@@ -1,0 +1,24 @@
+name: 'CRA Readiness Check'
+description: 'Indicative EU Cyber Resilience Act readiness signals for your repo (SBOM, vuln policy, updates). Not legal advice.'
+author: 'GerardD95'
+branding:
+  icon: 'shield'
+  color: 'blue'
+inputs:
+  path:
+    description: 'Directory to scan (defaults to the workspace)'
+    required: false
+  fail-under:
+    description: 'Fail the step if the score (0-100) is below this value'
+    required: false
+    default: '0'
+outputs:
+  score:
+    description: 'Readiness score 0-100'
+  passed:
+    description: 'Number of signals found'
+  total:
+    description: 'Number of signals checked'
+runs:
+  using: 'node20'
+  main: 'src/main.js'

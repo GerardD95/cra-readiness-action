@@ -1,0 +1,8 @@
+{
+  "name": "cra-readiness-action",
+  "version": "1.0.0",
+  "description": "Indicative EU Cyber Resilience Act readiness signals for a repository (not legal advice)",
+  "license": "MIT",
+  "scripts": { "test": "node --test test/checks.test.js" },
+  "engines": { "node": ">=20" }
+}
